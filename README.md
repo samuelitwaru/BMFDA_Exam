@@ -32,6 +32,7 @@ in Uganda (Kampala, Wakiso, Mukono, Jinja). All monetary values are in Uganda sh
 | `m2_data_prep.py` | 2(a) Data inspection, quality checks and preparation (no rows deleted) | `data_clean/customers.csv`, `transactions.csv`, `branch_monthly.csv` |
 | `m2_integration.py` | 2(b) Integration of customers and transactions on `Customer_ID` | `data_clean/transactions_customers.csv`, `customer_summary.csv` |
 | `m2_descriptives.py` | 2(c) Descriptive summaries and visualisations of customers and sales | Tables 2.4–2.6 (console), `figures/fig2_1_customers.png`, `figures/fig2_2_sales.png` |
+| `m2_correlations.py` | 2(d) Pearson and Spearman correlations: visits, satisfaction and spending | Table 2.7 (console), `figures/fig2_3_correlations.png` |
 
 ## How to reproduce
 
@@ -42,6 +43,7 @@ pip install -r requirements.txt
 python m2_data_prep.py        # run first: creates data_clean/ used by later scripts
 python m2_integration.py
 python m2_descriptives.py
+python m2_correlations.py
 python m1_headline_figures.py
 python m1_workflow.py
 ```
