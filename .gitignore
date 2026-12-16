@@ -1,0 +1,20 @@
+# Answer booklet and its working files (submitted separately on Moodle)
+*.docx
+~$*
+backups/
+templates/
+tools/
+report.md
+build_docx.py
+
+# Exam paper
+*.pdf
+
+# Derived data (regenerate with: python m2_data_prep.py)
+data_clean/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
