@@ -29,7 +29,8 @@ in Uganda (Kampala, Wakiso, Mukono, Jinja). All monetary values are in Uganda sh
 |---|---|---|
 | `m1_headline_figures.py` | 1(a) Preliminary evidence for the business problems | Console summary |
 | `m1_workflow.py` | 1(e) Analytical workflow | `figures/fig1_1_workflow.png` |
-| `m2_data_prep.py` | 2(a) Data inspection, quality checks and preparation (no rows deleted) | `data_clean/*.csv` |
+| `m2_data_prep.py` | 2(a) Data inspection, quality checks and preparation (no rows deleted) | `data_clean/customers.csv`, `transactions.csv`, `branch_monthly.csv` |
+| `m2_integration.py` | 2(b) Integration of customers and transactions on `Customer_ID` | `data_clean/transactions_customers.csv`, `customer_summary.csv` |
 
 ## How to reproduce
 
@@ -38,6 +39,7 @@ Python 3.11 or later is required.
 ```bash
 pip install -r requirements.txt
 python m2_data_prep.py        # run first: creates data_clean/ used by later scripts
+python m2_integration.py
 python m1_headline_figures.py
 python m1_workflow.py
 ```
