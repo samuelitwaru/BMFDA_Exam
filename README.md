@@ -41,6 +41,7 @@ Each notebook is saved with its outputs, so the results can be read on GitHub wi
 | | 3(c) Logistic regression of churn: odds ratios, marginal effects, AUC | Table 3.3, `figures/fig3_3_churn_odds_ratios.png` |
 | | 3(d) Predicted churn probabilities for Customers A, B and C, with worked calculation | Tables 3.4–3.5 |
 | `milestone4.ipynb` | 4(a) Current ratio, margins, inventory turnover and debt-to-equity by branch, 2024–2025 | Tables 4.1–4.2, `figures/fig4_1_branch_ratios.png` |
+| | 4(b) Revenue and opex budget variances (UGX and % of budget), material months flagged | Tables 4.3–4.4, `figures/fig4_2_budget_variance.png` |
 
 ## How to reproduce
 
