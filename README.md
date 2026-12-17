@@ -38,6 +38,7 @@ Each notebook is saved with its outputs, so the results can be read on GitHub wi
 | | 2(e) Branch comparison of revenue and operating expenses, 2024–2025 | Table 2.8, `figures/fig2_4_branches.png` |
 | `milestone3.ipynb` | 3(a) OLS regression of average monthly spending on seven customer variables | Table 3.1, `figures/fig3_1_spending_coefficients.png` |
 | | 3(b) Model adequacy: assumption tests, VIF, influence, 10-fold cross-validated R² | Table 3.2, `figures/fig3_2_spending_diagnostics.png` |
+| | 3(c) Logistic regression of churn: odds ratios, marginal effects, AUC | Table 3.3, `figures/fig3_3_churn_odds_ratios.png` |
 
 ## How to reproduce
 
