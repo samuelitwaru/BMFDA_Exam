@@ -33,6 +33,7 @@ in Uganda (Kampala, Wakiso, Mukono, Jinja). All monetary values are in Uganda sh
 | `m2_integration.py` | 2(b) Integration of customers and transactions on `Customer_ID` | `data_clean/transactions_customers.csv`, `customer_summary.csv` |
 | `m2_descriptives.py` | 2(c) Descriptive summaries and visualisations of customers and sales | Tables 2.4–2.6 (console), `figures/fig2_1_customers.png`, `figures/fig2_2_sales.png` |
 | `m2_correlations.py` | 2(d) Pearson and Spearman correlations: visits, satisfaction and spending | Table 2.7 (console), `figures/fig2_3_correlations.png` |
+| `m2_branch_trends.py` | 2(e) Branch comparison of revenue and operating expenses, 2024–2025 | Table 2.8 (console), `figures/fig2_4_branches.png` |
 
 ## How to reproduce
 
@@ -44,6 +45,7 @@ python m2_data_prep.py        # run first: creates data_clean/ used by later scr
 python m2_integration.py
 python m2_descriptives.py
 python m2_correlations.py
+python m2_branch_trends.py
 python m1_headline_figures.py
 python m1_workflow.py
 ```
