@@ -16,45 +16,43 @@ in Uganda (Kampala, Wakiso, Mukono, Jinja). All monetary values are in Uganda sh
 | Path | Contents |
 |---|---|
 | `datasets/` | Exam data: `Nile_Retailers_Project_Exam_Data.xlsx` (six sheets) and the data dictionary |
-| `m1_*.py` | Milestone 1: project design (preliminary problem evidence, workflow diagram) |
-| `m2_*.py` | Milestone 2: data management and exploratory data analysis |
-| `m3_*.py` | Milestone 3: statistical and predictive analytics *(in progress)* |
-| `m4_*.py` | Milestone 4: financial and investment analytics *(in progress)* |
-| `figures/` | Figures produced by the scripts, as used in the report |
-| `data_clean/` | Prepared data written by `m2_data_prep.py` (not committed; regenerate locally) |
+| `milestone1.ipynb` | Milestone 1: project design (preliminary problem evidence, workflow diagram) |
+| `milestone2.ipynb` | Milestone 2: data management and exploratory data analysis |
+| `milestone3.ipynb` | Milestone 3: statistical and predictive analytics *(in progress)* |
+| `milestone4.ipynb` | Milestone 4: financial and investment analytics *(in progress)* |
+| `figures/` | Figures produced by the notebooks, as used in the report |
+| `data_clean/` | Prepared data written by part 2(a) of `milestone2.ipynb` (not committed; regenerate locally) |
 
-## Scripts by milestone
+Each notebook is saved with its outputs, so the results can be read on GitHub without running anything.
 
-| Script | Milestone | Output |
+## Notebook contents
+
+| Notebook | Part | Output |
 |---|---|---|
-| `m1_headline_figures.py` | 1(a) Preliminary evidence for the business problems | Console summary |
-| `m1_workflow.py` | 1(e) Analytical workflow | `figures/fig1_1_workflow.png` |
-| `m2_data_prep.py` | 2(a) Data inspection, quality checks and preparation (no rows deleted) | `data_clean/customers.csv`, `transactions.csv`, `branch_monthly.csv` |
-| `m2_integration.py` | 2(b) Integration of customers and transactions on `Customer_ID` | `data_clean/transactions_customers.csv`, `customer_summary.csv` |
-| `m2_descriptives.py` | 2(c) Descriptive summaries and visualisations of customers and sales | Tables 2.4–2.6 (console), `figures/fig2_1_customers.png`, `figures/fig2_2_sales.png` |
-| `m2_correlations.py` | 2(d) Pearson and Spearman correlations: visits, satisfaction and spending | Table 2.7 (console), `figures/fig2_3_correlations.png` |
-| `m2_branch_trends.py` | 2(e) Branch comparison of revenue and operating expenses, 2024–2025 | Table 2.8 (console), `figures/fig2_4_branches.png` |
+| `milestone1.ipynb` | 1(a) Preliminary evidence for the business problems (P1–P4) | Printed summaries |
+| | 1(e) Analytical workflow | `figures/fig1_1_workflow.png` |
+| `milestone2.ipynb` | 2(a) Data inspection, quality checks and preparation (no rows deleted) | `data_clean/customers.csv`, `transactions.csv`, `branch_monthly.csv` |
+| | 2(b) Integration of customers and transactions on `Customer_ID` | `data_clean/transactions_customers.csv`, `customer_summary.csv` |
+| | 2(c) Descriptive summaries and visualisations of customers and sales | Tables 2.4–2.6, `figures/fig2_1_customers.png`, `figures/fig2_2_sales.png` |
+| | 2(d) Pearson and Spearman correlations: visits, satisfaction and spending | Table 2.7, `figures/fig2_3_correlations.png` |
+| | 2(e) Branch comparison of revenue and operating expenses, 2024–2025 | Table 2.8, `figures/fig2_4_branches.png` |
 
 ## How to reproduce
 
-Python 3.11 or later is required.
+Python 3.11 or later is required. Run the notebooks from the repository root, Milestone 2 before
+Milestones 3 and 4, because part 2(a) creates the `data_clean/` files that later parts read.
 
 ```bash
 pip install -r requirements.txt
-python m2_data_prep.py        # run first: creates data_clean/ used by later scripts
-python m2_integration.py
-python m2_descriptives.py
-python m2_correlations.py
-python m2_branch_trends.py
-python m1_headline_figures.py
-python m1_workflow.py
+jupyter nbconvert --to notebook --execute --inplace milestone2.ipynb
+jupyter nbconvert --to notebook --execute --inplace milestone1.ipynb
 ```
 
-Run each script from the repository root.
+Alternatively, open each notebook in Jupyter or VS Code and choose *Run All*.
 
 ## Data notes
 
 - Customer and transaction records link through `Customer_ID`.
 - Fraud or irregularity flags are alerts for review, not proof of fraud.
-- Missing values, inconsistencies and unusual observations are handled in `m2_data_prep.py`.
-  Each decision is documented in the script and in the report, and no observation is deleted.
+- Missing values, inconsistencies and unusual observations are handled in part 2(a) of `milestone2.ipynb`.
+  Each decision is documented in the notebook and in the report, and no observation is deleted.
