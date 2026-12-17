@@ -19,7 +19,7 @@ in Uganda (Kampala, Wakiso, Mukono, Jinja). All monetary values are in Uganda sh
 | `milestone1.ipynb` | Milestone 1: project design (preliminary problem evidence, workflow diagram) |
 | `milestone2.ipynb` | Milestone 2: data management and exploratory data analysis |
 | `milestone3.ipynb` | Milestone 3: statistical and predictive analytics |
-| `milestone4.ipynb` | Milestone 4: financial and investment analytics *(in progress)* |
+| `milestone4.ipynb` | Milestone 4: financial and investment analytics |
 | `figures/` | Figures produced by the notebooks, as used in the report |
 | `data_clean/` | Prepared data written by part 2(a) of `milestone2.ipynb` (not committed; regenerate locally) |
 
@@ -40,6 +40,7 @@ Each notebook is saved with its outputs, so the results can be read on GitHub wi
 | | 3(b) Model adequacy: assumption tests, VIF, influence, 10-fold cross-validated R² | Table 3.2, `figures/fig3_2_spending_diagnostics.png` |
 | | 3(c) Logistic regression of churn: odds ratios, marginal effects, AUC | Table 3.3, `figures/fig3_3_churn_odds_ratios.png` |
 | | 3(d) Predicted churn probabilities for Customers A, B and C, with worked calculation | Tables 3.4–3.5 |
+| `milestone4.ipynb` | 4(a) Current ratio, margins, inventory turnover and debt-to-equity by branch, 2024–2025 | Tables 4.1–4.2, `figures/fig4_1_branch_ratios.png` |
 
 ## How to reproduce
 
@@ -51,6 +52,7 @@ pip install -r requirements.txt
 jupyter nbconvert --to notebook --execute --inplace milestone2.ipynb
 jupyter nbconvert --to notebook --execute --inplace milestone1.ipynb
 jupyter nbconvert --to notebook --execute --inplace milestone3.ipynb
+jupyter nbconvert --to notebook --execute --inplace milestone4.ipynb
 ```
 
 Alternatively, open each notebook in Jupyter or VS Code and choose *Run All*.
