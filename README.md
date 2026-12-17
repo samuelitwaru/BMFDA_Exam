@@ -18,7 +18,7 @@ in Uganda (Kampala, Wakiso, Mukono, Jinja). All monetary values are in Uganda sh
 | `datasets/` | Exam data: `Nile_Retailers_Project_Exam_Data.xlsx` (six sheets) and the data dictionary |
 | `milestone1.ipynb` | Milestone 1: project design (preliminary problem evidence, workflow diagram) |
 | `milestone2.ipynb` | Milestone 2: data management and exploratory data analysis |
-| `milestone3.ipynb` | Milestone 3: statistical and predictive analytics *(in progress)* |
+| `milestone3.ipynb` | Milestone 3: statistical and predictive analytics |
 | `milestone4.ipynb` | Milestone 4: financial and investment analytics *(in progress)* |
 | `figures/` | Figures produced by the notebooks, as used in the report |
 | `data_clean/` | Prepared data written by part 2(a) of `milestone2.ipynb` (not committed; regenerate locally) |
@@ -36,6 +36,7 @@ Each notebook is saved with its outputs, so the results can be read on GitHub wi
 | | 2(c) Descriptive summaries and visualisations of customers and sales | Tables 2.4–2.6, `figures/fig2_1_customers.png`, `figures/fig2_2_sales.png` |
 | | 2(d) Pearson and Spearman correlations: visits, satisfaction and spending | Table 2.7, `figures/fig2_3_correlations.png` |
 | | 2(e) Branch comparison of revenue and operating expenses, 2024–2025 | Table 2.8, `figures/fig2_4_branches.png` |
+| `milestone3.ipynb` | 3(a) OLS regression of average monthly spending on seven customer variables | Table 3.1, `figures/fig3_1_spending_coefficients.png` |
 
 ## How to reproduce
 
@@ -46,6 +47,7 @@ Milestones 3 and 4, because part 2(a) creates the `data_clean/` files that later
 pip install -r requirements.txt
 jupyter nbconvert --to notebook --execute --inplace milestone2.ipynb
 jupyter nbconvert --to notebook --execute --inplace milestone1.ipynb
+jupyter nbconvert --to notebook --execute --inplace milestone3.ipynb
 ```
 
 Alternatively, open each notebook in Jupyter or VS Code and choose *Run All*.
